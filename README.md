@@ -7,8 +7,8 @@ runs.
 
 Built by **Amer Karim**.
 
-- Live page: https://amerkarim114-hab.github.io/Amer-Karim-Magnetism-Calculator/
-- Source: https://github.com/amerkarim114-hab/Amer-Karim-Magnetism-Calculator
+- Live page: https://amerkarimhm.github.io/Amer-Karim-Magnetism-and-Induction/
+- Source: https://github.com/amerkarimhm/Amer-Karim-Magnetism-and-Induction
 
 ## The formulas
 
